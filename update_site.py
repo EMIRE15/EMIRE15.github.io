@@ -203,7 +203,7 @@ STRUCTURED_DATA = {
         'product': {
             'name': 'HID屋 LEDフォグランプ 2色切り替え Vシリーズ 車検対応',
             'price': '9860',
-            'description': '4色切り替え可能。5600lm〜9900lmの圧倒的明るさ。H8/H11/H16/HB4対応。',
+            'description': 'ホワイト＋選べる1色の2色切り替え。5600lm〜9900lm（色により異なる）。H8/H11/H16/HB4対応。',
         },
     },
     'review-led-headlight.html': {
